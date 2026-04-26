@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Infant Monitoring Research Project</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <main>
+    <section id="home" class="card hero">
+      <h2>AI Based Infant Monitoring System</h2>
+      <p class="tagline">
+        Cry Intelligence | Hazard Detection | Sleep Safety | Diaper Wetness
+      </p>
+      <p>
+        This research proposes a unified intelligent monitoring platform
+        that protects infants through proactive safety detection and
+        adaptive soothing. The system combines audio intelligence, computer
+        vision, posture sensing, and diaper wetness monitoring to support
+        caregivers with fast and meaningful alerts.
+      </p>
+      <div class="stats">
+        <span>1900+ Images</span>
+        <span>19+ Hazards</span>
+        <span>92.3% mAP@0.5</span>
+        <span>88.5% Cry Validation Accuracy</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#solution" class="hero-btn">Explore Solution</a>
+        <a href="#about" class="hero-btn ghost">Meet the Team</a>
+      </div>
+    </section>
+
+    <header class="site-header">
+      <nav aria-label="Main navigation" class="main-nav">
+        <a href="#home">Home</a>
+        <a href="#research">Research</a>
+        <a href="#solution">Solution</a>
+        <a href="#documents-presentations">Documents &amp; Presentations</a>
+        <a href="#about">About</a>
+        <a href="#results">Results</a>
+        <a href="#milestones">Milestones</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+
+    <div class="site">
+      <section id="research" class="card">
+        <h2>Our Research</h2>
+        <h3 class="subheading">Project Scope</h3>
+        <div class="grid-two">
+          <article>
+            <h3>Literature Survey</h3>
+            <p>
+              Literature Survey
+
+Existing research in infant monitoring systems spans multiple domains including health monitoring, safety detection, behavioral analysis, and automated caregiving. Traditional baby monitoring solutions primarily provide audio and video surveillance, requiring continuous human supervision and offering only reactive responses to incidents .
+
+In the domain of diaper wetness detection, prior approaches rely heavily on sensor-based systems, such as RFID-enabled moisture detectors, capacitive textile sensors, and wireless monitoring frameworks. While these systems enable automated alerts, they introduce hardware dependency, high cost, posture sensitivity, and user discomfort, limiting scalability and practicality .
+
+For infant cry analysis, early systems used traditional machine learning models such as SVMs and Random Forests, which struggle to handle complex temporal audio patterns. Recent studies have adopted deep learning architectures (CNN, LSTM, CRNN) to improve classification accuracy. However, most systems focus only on cry detection or classification, without providing intelligent or adaptive soothing responses .
+
+In terms of infant safety monitoring, object detection techniques such as YOLO have demonstrated strong performance in real-time applications. However, existing systems mainly act as passive observers, lacking the ability to perform context-aware hazard detection or proximity-based risk assessment .
+
+Similarly, in sleep safety monitoring, research has explored posture detection and facial analysis using computer vision. While deep learning models improve detection accuracy, many systems focus on single safety indicators (e.g., posture only) and fail to provide a comprehensive assessment of breathing safety and obstruction risks .
+
+Overall, although significant progress has been made across individual domains, most existing solutions remain fragmented, reactive, and limited to single-task functionality.
+            </p>
+          </article>
+          <article>
+            <h3>Research Gap</h3>
+            <p>
+             Research Gap
+
+Despite advancements in AI-based infant monitoring, several critical gaps remain:
+
+• Lack of Integrated Systems
+Most existing solutions address only a single aspect of infant care (wetness, crying, safety, or sleep), without providing a unified monitoring framework.
+
+• Reactive Rather Than Proactive Monitoring
+Traditional systems primarily detect events after they occur, rather than predicting or preventing risks in real time .
+
+• Limited Context Awareness
+Current systems lack the ability to combine multiple signals (visual, audio, environmental) to make context-aware decisions about infant safety and well-being.
+
+• Absence of Intelligent Intervention Mechanisms
+Cry detection systems rarely include adaptive or personalized soothing responses, failing to close the loop between detection and action .
+
+• Hardware Dependency and Cost Issues
+Sensor-based approaches introduce wearable devices, embedded electronics, and maintenance requirements, reducing accessibility and scalability .
+
+• Single-Factor Safety Analysis in Sleep Monitoring
+Existing sleep monitoring systems often analyze only posture or movement, without combining multiple indicators such as breathing obstruction and facial coverage .
+
+• Privacy Concerns in Cloud-Based Systems
+Many modern monitoring systems rely on cloud processing, raising data privacy and security concerns, especially for sensitive infant data
+            </p>
+          </article>
+          <article>
+            <h3>Research Problem</h3>
+            <p>
+              How to design and implement a unified, intelligent, and non-invasive infant monitoring system that integrates multiple aspects of infant care health, safety, emotional state, and behavior while providing real-time, context-aware detection and proactive intervention without relying on complex hardware or compromising user privacy?”
+
+More specifically, the key challenges include: Existing systems are fragmented, addressing only isolated problems such as wetness detection or cry analysis. Current monitoring solutions are reactive, failing to prevent risks before they occur. There is a lack of systems capable of multi-modal analysis combining vision, audio, and environmental data. Most solutions do not provide automated, intelligent responses to detected infant needs. Hardware-based approaches introduce cost, discomfort, and scalability limitations. Privacy concerns arise due to cloud-based data processing.
+            </p>
+          </article>
+          <article>
+            <h3>Main Objective</h3>
+            <p>
+              The main objective of this research is to design and develop a unified, AI-powered, non-invasive infant monitoring and safety system that integrates multi-modal data (visual, audio, and environmental inputs) to enable real-time detection, intelligent analysis, and proactive intervention for improving infant health, safety, and emotional well-being while reducing caregiver burden and preserving data privacy through edge-based deployment.
+            </p>
+          </article>
+          <article>
+            <h3>Methodology</h3>
+            <p>
+              Dataset collection, preprocessing, model training (YOLOv8 and
+              CRNN), risk scoring, reinforcement learning for soothing
+              decisions, and edge deployment with web/mobile monitoring.
+            </p>
+          </article>
+          <article>
+            <h3>Technologies Used</h3>
+            <p>
+              Python, YOLOv8, TensorFlow/Keras, OpenCV, Librosa, HTML, CSS,
+              and edge deployment tools.
+            </p>
+          </article>
+        </div>
+        <h3 class="subheading">Specific Objectives</h3>
+          <div class="objectives-list">
+            <div class="objective-block">
+              <h4>1. Diaper Wetness Detection</h4>
+              <ul>
+                <li>Develop a vision-based, non-invasive wetness detection model using a two-stage deep learning approach (segmentation + classification).</li>
+                <li>Accurately classify diaper condition into clinically meaningful states (Clean vs Wet) for timely caregiver intervention.</li>
+                <li>Enable real-time edge deployment for continuous monitoring without wearable or sensor-based devices.</li>
+              </ul>
+            </div>
+            <div class="objective-block">
+              <h4>2. Cry Classification &amp; Smart Soothing System</h4>
+              <ul>
+                <li>Design a deep learning–based cry classification model (CRNN) capable of identifying multiple infant emotional and physical states.</li>
+                <li>Implement a reinforcement learning–based decision system that dynamically selects optimal soothing strategies.</li>
+                <li>Generate personalized, context-aware soothing responses using AI voice synthesis and music intervention.</li>
+              </ul>
+            </div>
+            <div class="objective-block">
+              <h4>3. Harmful Object Detection &amp; Safety Monitoring</h4>
+              <ul>
+                <li>Develop a real-time object detection system (YOLO-based) capable of identifying multiple household hazards.</li>
+                <li>Implement proximity-based risk assessment to evaluate the level of danger between infant and detected objects.</li>
+                <li>Generate proactive alerts to prevent accidents before they occur.</li>
+              </ul>
+            </div>
+            <div class="objective-block">
+              <h4>4. Sleep Posture &amp; Face Coverage Monitoring</h4>
+              <ul>
+                <li>Design a computer vision system that detects infant sleeping posture and facial (nose) visibility.</li>
+                <li>Identify unsafe sleep conditions associated with suffocation and breathing obstruction risks.</li>
+                <li>Provide real-time safety alerts for timely caregiver intervention.</li>
+              </ul>
+            </div>
+            <div class="objective-block">
+              <h4>5. System Integration &amp; Architecture</h4>
+              <ul>
+                <li>Integrate all components into a unified, multi-modal infant monitoring system.</li>
+                <li>Ensure seamless processing of visual and audio data streams in real time.</li>
+                <li>Develop a user-friendly interface/dashboard for monitoring and alerts.</li>
+              </ul>
+            </div>
+            <div class="objective-block">
+              <h4>6. Edge Deployment &amp; Privacy</h4>
+              <ul>
+                <li>Implement the system on an edge computing platform (e.g., Raspberry Pi) for low-latency processing.</li>
+                <li>Ensure data privacy and security by avoiding cloud-based storage of sensitive data.</li>
+                <li>Maintain cost-effective and scalable deployment for real-world usage.</li>
+              </ul>
+            </div>
+          </div>
+        <div class="grid-two module-grid">
+          <article class="module-card">
+            <img src="public/icons/cry.svg" alt="Cry module icon" class="module-icon" />
+            <h3>Cry Analysis and Smart AI Soothing</h3>
+            <p>
+              Uses CRNN-based cry classification with 7 consolidated distress
+              states and adaptive Q-learning to trigger either soothing music
+              or AI-generated parent-like voice responses.
+            </p>
+          </article>
+          <article class="module-card">
+            <img src="public/icons/hazard.svg" alt="Hazard module icon" class="module-icon" />
+            <h3>Harmful Object Detection Around Infant</h3>
+            <p>
+              Uses fine-tuned YOLOv8 to detect 19+ household hazards and
+              computes infant-to-object proximity for three risk levels (safe,
+              warning, critical) with sub-200ms alerts.
+            </p>
+          </article>
+          <article class="module-card">
+            <img src="public/icons/sleep.svg" alt="Sleep module icon" class="module-icon" />
+            <h3>Nose and Posture Detection</h3>
+            <p>
+              Uses dual YOLO-based models to monitor nose visibility and sleep
+              posture and trigger safe, warning, or unsafe alerts for
+              breathing-related risks.
+            </p>
+          </article>
+          <article class="module-card">
+            <img src="public/icons/diaper.svg" alt="Diaper module icon" class="module-icon" />
+            <h3>Diaper Wet Detection</h3>
+            <p>
+              Uses a two-stage vision pipeline (stripe segmentation + wetness
+              classification) to detect Clean/Wet diaper states and send
+              real-time alerts.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="solution" class="card">
+        <h2>Our Solution</h2>
+        <section class="desc-arch-section">
+          <div class="description-section">
+            <h2>AI-Driven Infant Monitoring and Safety System</h2>
+            <p>
+              The proposed project presents a comprehensive, AI-driven infant
+              monitoring and safety system that integrates four intelligent
+              components to address critical aspects of infant care: diaper
+              wetness detection, cry classification with automated soothing,
+              harmful object detection, and sleep posture monitoring.<br /><br />
+              The first component introduces a non-invasive, computer
+              vision–based diaper wetness detection system that utilizes a
+              two-stage deep learning framework—stripe segmentation followed
+              by binary classification—to accurately identify wetness status,
+              eliminating the need for embedded sensors while enabling
+              real-time deployment on edge devices such as the Raspberry Pi 5
+              with a camera module.<br /><br />
+              The second component, “Calm Cry AI,” extends beyond passive
+              monitoring by employing a Convolutional Recurrent Neural Network
+              (CRNN) to classify infant cries into multiple states and
+              integrates a reinforcement learning–based decision system to
+              actively soothe the infant through personalized responses,
+              including adaptive parental voice synthesis and context-aware
+              music selection.<br /><br />
+              The third component focuses on proactive safety by leveraging
+              YOLOv8 object detection to identify over 21 potential household
+              hazards in real time, combined with proximity analysis to alert
+              caregivers before dangerous interactions occur, ensuring a shift
+              from passive monitoring to preventive intervention.<br /><br />
+              The fourth component enhances sleep safety by detecting infant
+              posture and facial visibility using dedicated YOLO-based models,
+              where nose visibility indicates unobstructed breathing and
+              posture classification identifies unsafe sleeping positions
+              associated with suffocation risks.<br /><br />
+              Together, these components operate within a unified edge-based
+              architecture that ensures privacy, low latency, and real-time
+              responsiveness without reliance on cloud infrastructure. By
+              combining computer vision, deep learning, reinforcement
+              learning, and IoT technologies, the system delivers a scalable,
+              non-invasive, and intelligent solution that reduces caregiver
+              burden, improves infant safety, and supports timely, data-driven
+              caregiving interventions in both home and clinical environments.
+            </p>
+          </div>
+          <div class="diagram-section">
+            <h3>System Architecture</h3>
+            <img src="public/images/system-architecture.png" alt="System Architecture Diagram"
+              class="architecture-img" />
+          </div>
+        </section>
+      </section>
+
+      <section id="results" class="card">
+        <h2>Results</h2>
+        <ul class="list">
+          <li>
+            Harmful object detection reached 92.3% mAP@0.5 on the test set.
+          </li>
+          <li>
+            Real-time hazard inference supports 30+ FPS with less than 200ms
+            alerts.
+          </li>
+          <li>False positive rate for hazard alerts remained at 4.8%.</li>
+          <li>
+            Cry classification model achieved 88.50% validation accuracy.
+          </li>
+          <li>Diaper stripe segmentation achieved 99.5% mAP@0.5.</li>
+          <li>
+            Binary diaper wetness classifier achieved 100% on the controlled
+            dataset.
+          </li>
+          <li>
+            Sleep monitoring module showed strong precision/recall in test
+            scenarios.
+          </li>
+        </ul>
+      </section>
+
+      <section id="milestones" class="card">
+        <h2>Milestones</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">September 2025</p>
+              <h3>Project Proposal</h3>
+              <p class="timeline-desc">A Project Proposal is presented to potential sponsors or clients to receive
+                funding or get your project approved.</p>
+              <span class="timeline-mark">Marks: 6%</span>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">January 2026</p>
+              <h3>Progress Presentation 1</h3>
+              <p class="timeline-desc">A Project Proposal is presented to potential sponsors or clients to receive
+                funding or get your project approved.</p>
+              <span class="timeline-mark">Marks: 15%</span>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">March 2026</p>
+              <h3>Progress Presentation 2</h3>
+              <p class="timeline-desc">Progress Presentation II reviews the 90% completion status demonstration of the
+                project. Along with a Poster presentation which describes the project as a whole.</p>
+              <span class="timeline-mark">Marks: 18%</span>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">April 2026</p>
+              <h3>Research Paper</h3>
+              <p class="timeline-desc">Describes what you contribute to existing knowledge, giving due recognition to
+                all work that you referred in making new knowledge.</p>
+              <span class="timeline-mark">Marks: 10%</span>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">April 2026</p>
+              <h3>Website Assessment</h3>
+              <p class="timeline-desc">The Website helps to promote our research project and reveals all details related
+                to the project.</p>
+              <span class="timeline-mark">Marks: 2%</span>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">May 2026</p>
+              <h3>Final Presentation &amp; Viva</h3>
+              <p class="timeline-desc">Viva is held individually to assess each member's contribution to the project.
+              </p>
+              <span class="timeline-mark">Marks: 20%</span>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">May 2026</p>
+              <h3>Final Report</h3>
+              <p class="timeline-desc">Final Report evaluates the completed project done throughout the year. Marks
+                mentioned below includes marks for Individual &amp; group reports and also Final report.</p>
+              <span class="timeline-mark">Marks: 19%</span>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <p class="timeline-date">May 2026</p>
+              <h3>Logbook</h3>
+              <p class="timeline-desc">Status of the project is validated through the Logbook. This also includes,
+                Status documents 1 &amp; 2.</p>
+              <span class="timeline-mark">Marks: 2%</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="documents-presentations" class="card">
+        <h2>Documents &amp; Presentations</h2>
+        <div class="documents-grid">
+          <div class="doc-card available">
+            <h4>Project Proposal</h4>
+            <a href="#">View</a>
+            <span class="doc-status"></span>
+          </div>
+          <div class="doc-card available">
+            <h4>Checklist 1</h4>
+            <a href="#">View</a>
+            <span class="doc-status"></span>
+          </div>
+          <div class="doc-card available">
+            <h4>Progress Presentation - 1</h4>
+            <a href="#">View</a>
+            <span class="doc-status"></span>
+          </div>
+          <div class="doc-card available">
+            <h4>Research Paper</h4>
+            <a href="#">View</a>
+            <span class="doc-status"></span>
+          </div>
+          <div class="doc-card pending">
+            <h4>Progress Presentation - 2</h4>
+            <a href="#">View</a>
+            <span class="doc-status"></span>
+          </div>
+          <div class="doc-card pending">
+            <h4>Final Report &amp; Presentation</h4>
+            <a href="#">View</a>
+            <span class="doc-status"></span>
+          </div>
+          <div class="doc-card pending">
+            <h4>Checklist 2</h4>
+            <a href="#">View</a>
+            <span class="doc-status"></span>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="card">
+        <h2>About Us</h2>
+        <h3 class="subheading">Project Supervisory Panel</h3>
+        <div class="about-grid">
+          <article class="member-card supervisor-card">
+            <img class="profile-photo" src="public/images/nathali.jpg" alt="Dr. Nathali Silva" />
+            <p class="role-badge">Supervisor</p>
+            <h3>Dr. Nathali Silva</h3>
+            <p>Sri Lanka Institute of Information Technology (SLIIT)</p>
+            <p>Department of Information Technology</p>
+            <p>
+              <strong>Email:</strong>
+              <a href="mailto:nathali.s@sliit.lk">nathali.s@sliit.lk</a>
+            </p>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                </svg>
+              </a>
+            </div>
+          </article>
+          <article class="member-card supervisor-card">
+            <img class="profile-photo" src="public/images/jenny.jpg" alt="Ms. Jenny Krishara" />
+            <p class="role-badge">Co-supervisor</p>
+            <h3>Ms. Jenny Krishara</h3>
+            <p>Sri Lanka Institute of Information Technology (SLIIT)</p>
+            <p>Department of Information Technology</p>
+            <p>
+              <strong>Email:</strong>
+              <a href="mailto:jenny.k@sliit.lk">jenny.k@sliit.lk</a>
+            </p>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                </svg>
+
+              </a>
+            </div>
+          </article>
+          <article class="member-card supervisor-card">
+            <img class="profile-photo" src="public/images/eranga.jpg" alt="Dr. Eranga Wijesinghe" />
+            <p class="role-badge">External Supervisor</p>
+            <h3>Dr. Eranga Wijesinghe</h3>
+            <p>Sri Lanka Institute of Information Technology (SLIIT)</p>
+            <p>Department of Electrical &amp; Electronic Engineering</p>
+            <p>
+              <strong>Email:</strong>
+              <a href="mailto:eranga.w@sliit.lk">eranga.w@sliit.lk</a>
+            </p>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                </svg>
+
+              </a>
+            </div>
+          </article>
+        </div>
+        <h3 class="subheading">Research Team</h3>
+        <div class="about-grid">
+
+             <article class="member-card">
+            <img class="profile-photo" src="public/images/devmi.jpeg" alt="Fernando M.D.T" />
+            <h3>Fernando M.D.T</h3>
+            <p><strong>Role:</strong> Team Leader</p>
+            <p>
+              <strong>Email:</strong>
+              <a href="mailto:it22338648@my.sliit.lk">it22338648@my.sliit.lk</a>
+            </p>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                </svg>
+
+              </a>
+            </div>
+            <p>Safety analytics, deployment and testing workflows.</p>
+          </article>
+          <article class="member-card">
+            <img class="profile-photo" src="public/images/Sahan.jpg" alt="Bandara R.M.S.P" />
+            <h3>Bandara R.M.S.P</h3>
+            <p><strong>Role:</strong> Team Member</p>
+            <p>
+              <strong>Email:</strong>
+              <a href="mailto:it22308184@my.sliit.lk">it22308184@my.sliit.lk</a>
+            </p>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                </svg>
+
+              </a>
+            </div>
+            <p>AI and computer vision research implementation.</p>
+          </article>
+          <article class="member-card">
+            <img class="profile-photo" src="public/images/ravidu.jpeg" alt="Siriwardhana S.A.R.D" />
+            <h3>Siriwardhana S.A.R.D</h3>
+            <p><strong>Role:</strong> Team Member</p>
+            <p>
+              <strong>Email:</strong>
+              <a href="mailto:it22186560@my.sliit.lk">it22186560@my.sliit.lk</a>
+            </p>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                </svg>
+
+              </a>
+            </div>
+            <p>Cry intelligence and intelligent soothing pipeline.</p>
+          </article>
+       
+          <article class="member-card">
+            <img class="profile-photo" src="public/images/shashini.jpeg" alt="Jayasekara S.S" />
+            <h3>Jayasekara S.S</h3>
+            <p><strong>Role:</strong> Team Member</p>
+            <p>
+              <strong>Email:</strong>
+              <a href="mailto:it22923424@my.sliit.lk">it22923424@my.sliit.lk</a>
+            </p>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                  <path
+                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                </svg>
+
+              </a>
+            </div>
+            <p>Data preparation, model evaluation and documentation.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Contact Us</h2>
+        <p>
+          Phone: +94 77 123 4567 <br />Email: infantmonitoring.ai@gmail.com
+        </p>
+        <form class="contact-form" id="contactForm">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" />
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Write your message..."></textarea>
+          <button type="submit">Send Message</button>
+          <div id="form-status" style="margin-top:10px;"></div>
+        </form>
+      </section>
+
+      <script>
+        // Contact form submission handler
+        document.addEventListener('DOMContentLoaded', function () {
+          const form = document.getElementById('contactForm');
+          const statusDiv = document.getElementById('form-status');
+          form.addEventListener('submit', async function (e) {
+            e.preventDefault();
+            statusDiv.textContent = '';
+            const formData = {
+              name: form.name.value,
+              email: form.email.value,
+              message: form.message.value
+            };
+            try {
+              const res = await fetch('http://localhost:3001/contact', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(formData)
+              });
+              if (res.ok) {
+                statusDiv.style.color = 'green';
+                statusDiv.textContent = 'Message sent successfully!';
+                form.reset();
+              } else {
+                statusDiv.style.color = 'red';
+                statusDiv.textContent = 'Failed to send message. Please try again later.';
+              }
+            } catch (err) {
+              statusDiv.style.color = 'red';
+              statusDiv.textContent = 'Error sending message. Please check your connection.';
+            }
+          });
+        });
+      </script>
+  </main>
+  </div>
+</body>
+
+</html>
