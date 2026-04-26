@@ -56,7 +56,7 @@
         <div class="grid-two">
           <article>
             <h3>Literature Survey</h3>
-            <p>
+            <p style="text-align: justify;">
               Literature Survey
 
 Existing research in infant monitoring systems spans multiple domains including health monitoring, safety detection, behavioral analysis, and automated caregiving. Traditional baby monitoring solutions primarily provide audio and video surveillance, requiring continuous human supervision and offering only reactive responses to incidents .
@@ -74,36 +74,36 @@ Overall, although significant progress has been made across individual domains, 
           </article>
           <article>
             <h3>Research Gap</h3>
-            <p>
+            <p style="text-align: justify;">
              Research Gap
 
 Despite advancements in AI-based infant monitoring, several critical gaps remain:
 
-• Lack of Integrated Systems
+Lack of Integrated Systems
 Most existing solutions address only a single aspect of infant care (wetness, crying, safety, or sleep), without providing a unified monitoring framework.
 
-• Reactive Rather Than Proactive Monitoring
+Reactive Rather Than Proactive Monitoring
 Traditional systems primarily detect events after they occur, rather than predicting or preventing risks in real time .
 
-• Limited Context Awareness
+Limited Context Awareness
 Current systems lack the ability to combine multiple signals (visual, audio, environmental) to make context-aware decisions about infant safety and well-being.
 
-• Absence of Intelligent Intervention Mechanisms
+Absence of Intelligent Intervention Mechanisms
 Cry detection systems rarely include adaptive or personalized soothing responses, failing to close the loop between detection and action .
 
-• Hardware Dependency and Cost Issues
+Hardware Dependency and Cost Issues
 Sensor-based approaches introduce wearable devices, embedded electronics, and maintenance requirements, reducing accessibility and scalability .
 
-• Single-Factor Safety Analysis in Sleep Monitoring
+Single-Factor Safety Analysis in Sleep Monitoring
 Existing sleep monitoring systems often analyze only posture or movement, without combining multiple indicators such as breathing obstruction and facial coverage .
 
-• Privacy Concerns in Cloud-Based Systems
+Privacy Concerns in Cloud-Based Systems
 Many modern monitoring systems rely on cloud processing, raising data privacy and security concerns, especially for sensitive infant data
             </p>
           </article>
           <article>
             <h3>Research Problem</h3>
-            <p>
+            <p style="text-align: justify;">
               How to design and implement a unified, intelligent, and non-invasive infant monitoring system that integrates multiple aspects of infant care health, safety, emotional state, and behavior while providing real-time, context-aware detection and proactive intervention without relying on complex hardware or compromising user privacy?”
 
 More specifically, the key challenges include: Existing systems are fragmented, addressing only isolated problems such as wetness detection or cry analysis. Current monitoring solutions are reactive, failing to prevent risks before they occur. There is a lack of systems capable of multi-modal analysis combining vision, audio, and environmental data. Most solutions do not provide automated, intelligent responses to detected infant needs. Hardware-based approaches introduce cost, discomfort, and scalability limitations. Privacy concerns arise due to cloud-based data processing.
@@ -111,13 +111,13 @@ More specifically, the key challenges include: Existing systems are fragmented, 
           </article>
           <article>
             <h3>Main Objective</h3>
-            <p>
+            <p style="text-align: justify;">
               The main objective of this research is to design and develop a unified, AI-powered, non-invasive infant monitoring and safety system that integrates multi-modal data (visual, audio, and environmental inputs) to enable real-time detection, intelligent analysis, and proactive intervention for improving infant health, safety, and emotional well-being while reducing caregiver burden and preserving data privacy through edge-based deployment.
             </p>
           </article>
           <article>
             <h3>Methodology</h3>
-            <p>
+            <p style="text-align: justify;">
               Dataset collection, preprocessing, model training (YOLOv8 and
               CRNN), risk scoring, reinforcement learning for soothing
               decisions, and edge deployment with web/mobile monitoring.
@@ -131,57 +131,88 @@ More specifically, the key challenges include: Existing systems are fragmented, 
             </p>
           </article>
         </div>
-        <h3 class="subheading">Specific Objectives</h3>
-          <div class="objectives-list">
-            <div class="objective-block">
-              <h4>1. Diaper Wetness Detection</h4>
-              <ul>
-                <li>Develop a vision-based, non-invasive wetness detection model using a two-stage deep learning approach (segmentation + classification).</li>
-                <li>Accurately classify diaper condition into clinically meaningful states (Clean vs Wet) for timely caregiver intervention.</li>
-                <li>Enable real-time edge deployment for continuous monitoring without wearable or sensor-based devices.</li>
-              </ul>
-            </div>
-            <div class="objective-block">
-              <h4>2. Cry Classification &amp; Smart Soothing System</h4>
-              <ul>
-                <li>Design a deep learning–based cry classification model (CRNN) capable of identifying multiple infant emotional and physical states.</li>
-                <li>Implement a reinforcement learning–based decision system that dynamically selects optimal soothing strategies.</li>
-                <li>Generate personalized, context-aware soothing responses using AI voice synthesis and music intervention.</li>
-              </ul>
-            </div>
-            <div class="objective-block">
-              <h4>3. Harmful Object Detection &amp; Safety Monitoring</h4>
-              <ul>
-                <li>Develop a real-time object detection system (YOLO-based) capable of identifying multiple household hazards.</li>
-                <li>Implement proximity-based risk assessment to evaluate the level of danger between infant and detected objects.</li>
-                <li>Generate proactive alerts to prevent accidents before they occur.</li>
-              </ul>
-            </div>
-            <div class="objective-block">
-              <h4>4. Sleep Posture &amp; Face Coverage Monitoring</h4>
-              <ul>
-                <li>Design a computer vision system that detects infant sleeping posture and facial (nose) visibility.</li>
-                <li>Identify unsafe sleep conditions associated with suffocation and breathing obstruction risks.</li>
-                <li>Provide real-time safety alerts for timely caregiver intervention.</li>
-              </ul>
-            </div>
-            <div class="objective-block">
-              <h4>5. System Integration &amp; Architecture</h4>
-              <ul>
-                <li>Integrate all components into a unified, multi-modal infant monitoring system.</li>
-                <li>Ensure seamless processing of visual and audio data streams in real time.</li>
-                <li>Develop a user-friendly interface/dashboard for monitoring and alerts.</li>
-              </ul>
-            </div>
-            <div class="objective-block">
-              <h4>6. Edge Deployment &amp; Privacy</h4>
-              <ul>
-                <li>Implement the system on an edge computing platform (e.g., Raspberry Pi) for low-latency processing.</li>
-                <li>Ensure data privacy and security by avoiding cloud-based storage of sensitive data.</li>
-                <li>Maintain cost-effective and scalable deployment for real-world usage.</li>
-              </ul>
-            </div>
-          </div>
+
+
+
+        <section id="objectives" style="padding:40px; background:#f5f6f8;">
+
+  <h2 style="text-align:center; font-size:36px; color:#2f3b4c; margin-bottom:30px;">
+    Specific Objectives
+  </h2>
+
+  <div style="
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+    gap:20px;
+  ">
+
+    <!-- 1 -->
+    <div style="background:#fff; padding:20px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.08);">
+      <h3 style="color:#3b82f6;">Diaper Wetness Detection</h3>
+      <ul style="padding-left:18px; line-height:1.6; text-align:justify;">
+        <li>Develop a vision-based, non-invasive wetness detection model using a two-stage deep learning approach (segmentation + classification). </li>
+        <li>Accurately classify diaper condition into clinically meaningful states (Clean vs Wet) for timely caregiver intervention. </li>
+        <li>Enable real-time edge deployment for continuous monitoring without wearable or sensor-based devices.</li>
+      </ul>
+    </div>
+
+    <!-- 2 -->
+    <div style="background:#fff; padding:20px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.08);">
+      <h3 style="color:#22c55e;">Cry Classification & Soothing</h3>
+      <ul style="padding-left:18px; line-height:1.6; text-align:justify;">
+        <li>CRNN-based model for emotional and physical state detection.</li>
+        <li>Reinforcement learning for optimal soothing decisions.</li>
+        <li>AI-based voice & music intervention.</li>
+      </ul>
+    </div>
+
+    <!-- 3 -->
+    <div style="background:#fff; padding:20px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.08);">
+      <h3 style="color:#f97316;">Harmful Object Detection</h3>
+      <ul style="padding-left:18px; line-height:1.6; text-align:justify;">
+        <li>YOLO-based real-time hazard detection.</li>
+        <li>Proximity-based risk assessment.</li>
+        <li>Proactive alerts to prevent accidents.</li>
+      </ul>
+    </div>
+
+    <!-- 4 -->
+    <div style="background:#fff; padding:20px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.08);">
+      <h3 style="color:#ef4444;">Sleep Monitoring</h3>
+      <ul style="padding-left:18px; line-height:1.6; text-align:justify;">
+        <li>Detect posture and face (nose) visibility.</li>
+        <li>Identify unsafe sleep conditions.</li>
+        <li>Real-time safety alerts.</li>
+      </ul>
+    </div>
+
+    <!-- 5 -->
+    <div style="background:#fff; padding:20px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.08);">
+      <h3 style="color:#8b5cf6;">System Integration</h3>
+      <ul style="padding-left:18px; line-height:1.6; text-align:justify;">
+        <li>Unified multi-modal monitoring system.</li>
+        <li>Real-time audio & visual processing.</li>
+        <li>User-friendly dashboard interface.</li>
+      </ul>
+    </div>
+
+    <!-- 6 -->
+    <div style="background:#fff; padding:20px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.08);">
+      <h3 style="color:#14b8a6;">Edge Deployment & Privacy</h3>
+      <ul style="padding-left:18px; line-height:1.6; text-align:justify;">
+        <li>Deploy on Raspberry Pi for low latency.</li>
+        <li>No cloud storage → ensures privacy.</li>
+        <li>Cost-effective and scalable solution.</li>
+      </ul>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
         <div class="grid-two module-grid">
           <article class="module-card">
             <img src="public/icons/cry.svg" alt="Cry module icon" class="module-icon" />
@@ -227,7 +258,7 @@ More specifically, the key challenges include: Existing systems are fragmented, 
         <section class="desc-arch-section">
           <div class="description-section">
             <h2>AI-Driven Infant Monitoring and Safety System</h2>
-            <p>
+            <p style="text-align: justify;">
               The proposed project presents a comprehensive, AI-driven infant
               monitoring and safety system that integrates four intelligent
               components to address critical aspects of infant care: diaper
@@ -235,15 +266,15 @@ More specifically, the key challenges include: Existing systems are fragmented, 
               harmful object detection, and sleep posture monitoring.<br /><br />
               The first component introduces a non-invasive, computer
               vision–based diaper wetness detection system that utilizes a
-              two-stage deep learning framework—stripe segmentation followed
-              by binary classification—to accurately identify wetness status,
+              two-stage deep learning framework stripe segmentation followed
+              by binary classification to accurately identify wetness status,
               eliminating the need for embedded sensors while enabling
               real-time deployment on edge devices such as the Raspberry Pi 5
               with a camera module.<br /><br />
               The second component, “Calm Cry AI,” extends beyond passive
               monitoring by employing a Convolutional Recurrent Neural Network
               (CRNN) to classify infant cries into multiple states and
-              integrates a reinforcement learning–based decision system to
+              integrates a reinforcement learning based decision system to
               actively soothe the infant through personalized responses,
               including adaptive parental voice synthesis and context-aware
               music selection.<br /><br />
@@ -275,32 +306,46 @@ More specifically, the key challenges include: Existing systems are fragmented, 
         </section>
       </section>
 
-      <section id="results" class="card">
-        <h2>Results</h2>
-        <ul class="list">
-          <li>
-            Harmful object detection reached 92.3% mAP@0.5 on the test set.
-          </li>
-          <li>
-            Real-time hazard inference supports 30+ FPS with less than 200ms
-            alerts.
-          </li>
-          <li>False positive rate for hazard alerts remained at 4.8%.</li>
-          <li>
-            Cry classification model achieved 88.50% validation accuracy.
-          </li>
-          <li>Diaper stripe segmentation achieved 99.5% mAP@0.5.</li>
-          <li>
-            Binary diaper wetness classifier achieved 100% on the controlled
-            dataset.
-          </li>
-          <li>
-            Sleep monitoring module showed strong precision/recall in test
-            scenarios.
-          </li>
-        </ul>
-      </section>
+      <section id="results" style="padding: 40px; background: #f5f6f8;">
+  
+  <h2 style="text-align: center; font-size: 40px; color: #2f3b4c; margin-bottom: 30px;">
+    Results
+  </h2>
 
+  <div style="
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  ">
+
+    <div style="background:#fff; padding:20px; border-radius:15px; text-align:center; box-shadow:0 5px 15px rgba(0,0,0,0.08); border:1px solid #e0e6ed;">
+      <h3 style="color:#3b82f6; font-size:28px;">Harmful object detection</h3>
+      <p style="text-align: justify;">Real-time hazard inference supports 30+ FPS with less than 200ms alerts.</p>
+      <p style="text-align: justify;">Harmful object detection reached 92.3% mAP@0.5 on the test set.</p>
+      <p style="text-align: justify;">False positive rate for hazard alerts remained at 4.8%.</p>
+    </div>
+
+    <div style="background:#fff; padding:20px; border-radius:15px; text-align:center; box-shadow:0 5px 15px rgba(0,0,0,0.08); border:1px solid #e0e6ed;">
+      <h3 style="color:#ef4444; font-size:28px;">Cry classification mode</h3>
+      
+      <p style="text-align: justify;">Cry classification model achieved 88.50% validation accuracy.</p>
+    </div>
+
+    <div style="background:#fff; padding:20px; border-radius:15px; text-align:center; box-shadow:0 5px 15px rgba(0,0,0,0.08); border:1px solid #e0e6ed;">
+      <h3 style="color:#8b5cf6; font-size:28px;">Diaper stripe segmentation</h3>
+      <p style="text-align: justify;">Diaper wetness classifier achieved 100% accuracy on the controlled dataset.</p>
+      <p style="text-align: justify;">Diaper stripe segmentation achieved 99.5% mAP@0.5.</p>
+    </div>
+
+    <div style="background:#fff; padding:20px; border-radius:15px; text-align:center; box-shadow:0 5px 15px rgba(0,0,0,0.08); border:1px solid #e0e6ed;">
+      <h3 style="color:#22c55e; font-size:28px;">Sleep monitoring</h3>
+      
+      <p style="text-align: justify;">Sleep monitoring module showed strong precision/recall in test scenarios.</p>
+    </div>
+
+  </div>
+
+</section>
       <section id="milestones" class="card">
         <h2>Milestones</h2>
         <div class="timeline">
@@ -387,43 +432,43 @@ More specifically, the key challenges include: Existing systems are fragmented, 
         </div>
       </section>
 
-      <section id="documents-presentations" class="card">
+     <section id="documents-presentations" class="card">
         <h2>Documents &amp; Presentations</h2>
         <div class="documents-grid">
           <div class="doc-card available">
             <h4>Project Proposal</h4>
-            <a href="#">View</a>
-            <span class="doc-status"></span>
+            <a href="https://drive.google.com/drive/u/2/folders/1aZA_WrzPJbfH0k0M_63ENGzoqsVRpip3">View</a>
+            
           </div>
           <div class="doc-card available">
             <h4>Checklist 1</h4>
-            <a href="#">View</a>
-            <span class="doc-status"></span>
+            <a href="https://drive.google.com/drive/u/2/folders/1EGKsy0KeL394tnfYCPBNQTXpjsxceI1H">View</a>
+            
           </div>
           <div class="doc-card available">
             <h4>Progress Presentation - 1</h4>
-            <a href="#">View</a>
-            <span class="doc-status"></span>
+            <a href="https://drive.google.com/drive/u/2/folders/1W_qh3sY1q5Uk0wjDvjUtQ9h-ri0c79Ew">View</a>
+            
           </div>
           <div class="doc-card available">
             <h4>Research Paper</h4>
-            <a href="#">View</a>
-            <span class="doc-status"></span>
+            <a href="https://drive.google.com/drive/u/2/folders/1EjMO0WgalXnnpLKfJYUf3CSN2sPgFXK3">View</a>
+            
           </div>
           <div class="doc-card pending">
             <h4>Progress Presentation - 2</h4>
-            <a href="#">View</a>
-            <span class="doc-status"></span>
+            <a href="https://drive.google.com/drive/u/2/folders/1xjXFbyyWsTYo8nyiIegTcRHkaAYKM8sf">View</a>
+            
           </div>
           <div class="doc-card pending">
             <h4>Final Report &amp; Presentation</h4>
-            <a href="#">View</a>
-            <span class="doc-status"></span>
+            <a href="https://drive.google.com/drive/u/2/folders/1s7hEoDX2NzMLkqwTDURGk4mnqoN5wJFt">View</a>
+            
           </div>
           <div class="doc-card pending">
             <h4>Checklist 2</h4>
-            <a href="#">View</a>
-            <span class="doc-status"></span>
+            <a href="https://drive.google.com/drive/u/2/folders/1szoBuNjU0uOdJGEO0QxymbV3mzQBCqHq">View</a>
+            
           </div>
         </div>
       </section>
@@ -443,7 +488,7 @@ More specifically, the key challenges include: Existing systems are fragmented, 
               <a href="mailto:nathali.s@sliit.lk">nathali.s@sliit.lk</a>
             </p>
             <div class="social-links">
-              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+              <a href="https://www.linkedin.com/in/bhagya-nathali-silva-8ab73524" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
                   <path
                     d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
@@ -462,7 +507,7 @@ More specifically, the key challenges include: Existing systems are fragmented, 
               <a href="mailto:jenny.k@sliit.lk">jenny.k@sliit.lk</a>
             </p>
             <div class="social-links">
-              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+              <a href="https://www.linkedin.com/in/jenny-krishara-1a09a0111" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
                   <path
                     d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
@@ -504,7 +549,7 @@ More specifically, the key challenges include: Existing systems are fragmented, 
               <a href="mailto:it22338648@my.sliit.lk">it22338648@my.sliit.lk</a>
             </p>
             <div class="social-links">
-              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+              <a href="https://www.linkedin.com/in/devmi-fernando" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
                   <path
                     d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
@@ -523,7 +568,7 @@ More specifically, the key challenges include: Existing systems are fragmented, 
               <a href="mailto:it22308184@my.sliit.lk">it22308184@my.sliit.lk</a>
             </p>
             <div class="social-links">
-              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+              <a href="https://www.linkedin.com/in/sahan-pramuditha-20876024b" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
                   <path
                     d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
@@ -542,7 +587,7 @@ More specifically, the key challenges include: Existing systems are fragmented, 
               <a href="mailto:it22186560@my.sliit.lk">it22186560@my.sliit.lk</a>
             </p>
             <div class="social-links">
-              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+              <a href="https://www.linkedin.com/in/ravindu-siriwardhana-47457b324" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
                   <path
                     d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
@@ -562,7 +607,7 @@ More specifically, the key challenges include: Existing systems are fragmented, 
               <a href="mailto:it22923424@my.sliit.lk">it22923424@my.sliit.lk</a>
             </p>
             <div class="social-links">
-              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
+              <a href="https://www.linkedin.com/in/shashinijayasekara" target="_blank" rel="noopener noreferrer" class="linkedin-btn">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
                   <path
                     d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
